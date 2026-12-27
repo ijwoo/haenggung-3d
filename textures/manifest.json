@@ -1,0 +1,62 @@
+{
+ "plaster": {
+  "asset": "beige_wall_001",
+  "license": "CC0",
+  "page": "https://polyhaven.com/a/beige_wall_001",
+  "maps": {
+   "diff": "plaster/diff.jpg",
+   "nor_gl": "plaster/nor_gl.jpg",
+   "rough": "plaster/rough.jpg"
+  }
+ },
+ "asphalt": {
+  "asset": "asphalt_02",
+  "license": "CC0",
+  "page": "https://polyhaven.com/a/asphalt_02",
+  "maps": {
+   "diff": "asphalt/diff.jpg",
+   "nor_gl": "asphalt/nor_gl.jpg",
+   "rough": "asphalt/rough.jpg"
+  }
+ },
+ "stone_wall": {
+  "asset": "stone_wall_04",
+  "license": "CC0",
+  "page": "https://polyhaven.com/a/stone_wall_04",
+  "maps": {
+   "diff": "stone_wall/diff.jpg",
+   "nor_gl": "stone_wall/nor_gl.jpg",
+   "rough": "stone_wall/rough.jpg"
+  }
+ },
+ "paving": {
+  "asset": "floor_pavement",
+  "license": "CC0",
+  "page": "https://polyhaven.com/a/floor_pavement",
+  "maps": {
+   "diff": "paving/diff.jpg",
+   "nor_gl": "paving/nor_gl.jpg",
+   "rough": "paving/rough.jpg"
+  }
+ },
+ "snow": {
+  "asset": "snow_02",
+  "license": "CC0",
+  "page": "https://polyhaven.com/a/snow_02",
+  "maps": {
+   "diff": "snow/diff.jpg",
+   "nor_gl": "snow/nor_gl.jpg",
+   "rough": "snow/rough.jpg"
+  }
+ },
+ "brick": {
+  "asset": "red_brick",
+  "license": "CC0",
+  "page": "https://polyhaven.com/a/red_brick",
+  "maps": {
+   "diff": "brick/diff.jpg",
+   "nor_gl": "brick/nor_gl.jpg",
+   "rough": "brick/rough.jpg"
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "source": "AWS Terrain Tiles (terrarium)",
+ "zoom": 15,
+ "tiles": 42,
+ "cols": 1663,
+ "rows": 1711,
+ "step": 3,
+ "minX": -2493,
+ "minZ": -2565,
+ "bboxLocal": {
+  "minX": -1590.13,
+  "maxX": 1590.13,
+  "minZ": -1664.83,
+  "maxZ": 1664.83
+ },
+ "rawMin": 24.72,
+ "rawMax": 325.95,
+ "baseElevation": 26.23,
+ "minHeight": 0,
+ "maxHeight": 296.95
+}
