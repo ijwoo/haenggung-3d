@@ -4,13 +4,13 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"><meta name="mobile-web-app-capable" content="yes">
 <title>행궁동 3D — 눈 오는 해질녘 자전거 산책</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23364'/><path d='M4 15q12-3 12-9 0 6 12 9z' fill='%23fff'/><path d='M8 17h16v8H8z' fill='%23fb7'/></svg>">
-  <script type="module" crossorigin src="./assets/index-ukgWKXpO.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BGWx4ciU.css">
+  <script type="module" crossorigin src="./assets/index-DSt3x2OY.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BQJXF_gb.css">
 </head>
 <body>
 <div id="app"></div>
 <div id="place" class="glass"><div id="road">행궁동</div><div id="sub">수원시 팔달구</div></div>
-<div id="top"><button id="go" class="glass" type="button">전국 지도 ›</button><button id="wx" class="glass" type="button">날씨 ▾</button></div>
+<div id="top"><button id="go" class="glass" type="button">전국 지도 ›</button><button id="wx" class="glass" type="button">날씨 ▾</button><button id="snd" class="glass" type="button" aria-label="소리 끄기"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.500V5.500L7.500 9.500z" fill="currentColor"/><path class="w" d="M15.500 9a4.200 4.200 0 0 1 0 6M18.200 6.300a8 8 0 0 1 0 11.400"/><path class="x" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button></div>
 <div id="wxm" class="glass" hidden></div>
 <div id="tip" class="glass" hidden></div>
 <div id="map" class="glass"><canvas id="mini"></canvas><div id="north"></div></div>
@@ -18,9 +18,9 @@
 <div id="keys" class="glass">
 <span class="k-bike"><kbd>W</kbd><kbd>S</kbd>가감속</span><span class="k-bike"><kbd>A</kbd><kbd>D</kbd>조향</span><span class="k-bike"><kbd>Shift</kbd>부스트</span><span class="k-bike"><kbd>Space</kbd>브레이크</span>
 <span class="k-drone"><kbd>WASD</kbd>이동</span><span class="k-drone"><kbd>Q</kbd><kbd>E</kbd>하강·상승</span><span class="k-drone"><kbd>Shift</kbd>고속</span><span class="k-drone"><kbd>드래그</kbd>시선</span>
-<span><kbd>C</kbd>드론</span><span><kbd>R</kbd>리셋</span></div>
+<span class="k-bike"><kbd>B</kbd>벨</span><span><kbd>C</kbd>드론</span><span><kbd>R</kbd>리셋</span></div>
 <div id="stick" class="glass"><i></i></div>
-<div id="pad"><button id="b-reset" class="glass">리셋</button><button id="b-drone" class="glass">드론</button><button class="glass k-drone" data-key="KeyE">상승</button><button class="glass k-drone" data-key="KeyQ">하강</button><button class="glass k-bike" data-key="Space">정지</button><button class="glass" data-key="ShiftLeft">부스트</button></div>
+<div id="pad"><button id="b-reset" class="glass">리셋</button><button id="b-drone" class="glass">드론</button><button class="glass k-drone" data-key="KeyE">상승</button><button class="glass k-drone" data-key="KeyQ">하강</button><button class="glass k-bike" data-key="Space">정지</button><button class="glass" data-key="ShiftLeft">부스트</button><button id="b-bell" class="glass k-bike">벨</button></div>
 <div id="credit">© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · Overture Maps · AWS Terrain Tiles · Poly Haven<span id="credit-molit"> · <a href="https://www.vworld.kr/dtmk/dtmk_ntads_s002.do?svcCde=NA&amp;dsId=18">국토교통부</a></span> · 소상공인시장진흥공단<span id="credit-region"> · 수원시정연구원</span><span id="perf"></span></div>
 <div id="load"><h1 id="ltitle">행궁동, 눈 오는 해질녘</h1><div class="bar"><div id="lb"></div></div><div id="lt">준비 중</div><div id="lact" hidden><button type="button" id="lretry">다시 시도</button><button type="button" id="lmap">다른 곳 고르기</button></div></div>
 </body>
