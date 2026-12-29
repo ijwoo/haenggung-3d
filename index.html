@@ -1,12 +1,16 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" class="sky hold">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="동네 한 바퀴"><meta name="theme-color" content="#14121c"><link rel="manifest" href="./app.webmanifest"><link rel="apple-touch-icon" href="./icon-180.png">
-<title>행궁동 3D — 눈 오는 해질녘 자전거 산책</title>
+<title>동네 한 바퀴 — 전국 3D 라이딩</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23364'/><path d='M4 15q12-3 12-9 0 6 12 9z' fill='%23fff'/><path d='M8 17h16v8H8z' fill='%23fb7'/></svg>">
-  <script type="module" crossorigin src="./assets/index-BDNpa76q.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-ByNVxbml.css">
-</head>
+<script>(function(){var q=new URLSearchParams(location.search),k=['region','at','play','today','room','shot','speed'];document.documentElement.className=q.has('garage')?'gpage':q.has('lobby')||!k.some(function(x){return q.has(x)})?'lobby':'sky hold'})()</script>
+<link rel="stylesheet" href="./fonts/pretendard.css">
+  <script type="module" crossorigin src="./assets/index-CSnmnsNZ.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-CyDnTYdD.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-B8fafk9h.css">
+  <link rel="stylesheet" crossorigin href="./assets/style-BHiK--eF.css">
+<meta name="warm" content="./assets/main-DoN07yLI.js ./assets/gfx-BkIHxJ9W.js ./assets/preload-helper-CyDnTYdD.js ./assets/mute-BNs4nGAO.js ./assets/shade-CYLxtNs3.js ./assets/slots-BXf72E7U.js ./assets/sky-CQp1J7Y6.js"></head>
 <body>
 <div id="app"></div>
 <div id="place" class="glass"><div id="road">행궁동</div><div id="sub">수원시 팔달구</div></div>
@@ -35,6 +39,7 @@
 <div id="stick" class="glass"><i></i></div>
 <div id="pad"><button id="b-drone" class="glass k-drone">내려오기</button><button class="glass k-drone" data-key="KeyE">상승</button><button class="glass k-drone" data-key="KeyQ">하강</button><button class="glass k-bike" data-key="Space">정지</button><button id="b-jump" class="glass k-foot">점프</button><button class="glass" data-key="ShiftLeft"><span class="k-ride">부스트</span><span class="k-foot">달리기</span></button><button id="b-bell" class="glass k-bike">벨</button><button id="b-off" class="glass k-bike">내리기</button><button id="b-on" class="glass k-foot">타기</button></div>
 <div id="credit">© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a><button id="credit-b" type="button" aria-expanded="false" hidden>외 출처</button><span id="credit-more"> · Overture Maps · AWS Terrain Tiles · Poly Haven<span id="credit-molit"> · <a href="https://www.vworld.kr/dtmk/dtmk_ntads_s002.do?svcCde=NA&amp;dsId=18">국토교통부</a></span> · 소상공인시장진흥공단<span id="credit-region"> · 수원시정연구원</span><span id="perf"></span></span></div>
-<div id="load"><h1 id="ltitle">행궁동, 눈 오는 해질녘</h1><div class="bar"><div id="lb"></div></div><div id="lt">준비 중</div><div id="lact" hidden><button type="button" id="lretry">다시 시도</button><button type="button" id="lmap">다른 곳 고르기</button></div></div>
+<div id="sky" aria-hidden="true"><div class="base"></div><div class="far c"></div><div class="l c"></div><div class="r c"><i></i></div><div class="near c"></div><div class="streak"></div></div>
+<div id="load"><h1 id="ltitle">내려가는 중</h1><div class="bar"><div id="lb"></div></div><div id="lt">준비 중</div><div id="lact" hidden><button type="button" id="lretry">다시 시도</button><button type="button" id="lmap">다른 곳 고르기</button></div></div>
 </body>
 </html>
